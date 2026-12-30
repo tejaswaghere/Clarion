@@ -1,5 +1,11 @@
 # Clarion
 
+[![Checks](https://github.com/tejaswaghere/Clarion/actions/workflows/checks.yml/badge.svg)](https://github.com/tejaswaghere/Clarion/actions/workflows/checks.yml)
+
+**AI agents that know when to ask and when to act.**
+
+Research prototype by [Tejas Waghere](https://github.com/tejaswaghere). Clone this repository and run from its root. The core uses only the Python standard library. The project is not published on PyPI.
+
 *AI agents that know when to ask and when to act.*
 
 Clarion is a working name for a local decision-theory experiment. Suppose “best video” could mean most views, shares or watch time. If the same video wins all three, identifying the user's metric provides information but cannot improve selection.
@@ -8,7 +14,7 @@ Clarion is a working name for a local decision-theory experiment. Suppose “bes
 
 ## Stateful decision explorer
 
-[Open the offline report](docs/results/explorer.html) in a browser. Switch paired scenarios to see which evidence, permissions or corrections change the result. Select a policy to inspect its steps. Adjust the timing controls to compare asking early with waiting for useful work.
+Open the [offline report](docs/results/explorer.html) in a browser after cloning, or use the local preview below. Switch paired scenarios to see which evidence, permissions or corrections change the result. Select a policy to inspect its steps. Adjust the timing controls to compare asking early with waiting for useful work.
 
 [48-case simulation](docs/results/workflows-notes.md) · [Model experiments](docs/results/model-notes.md) · [External protocol](docs/decisions/0002-external.md)
 
@@ -23,7 +29,7 @@ $env:UV_CACHE_DIR = "$PWD\.cache\uv"
 uv sync --locked --python 3.12 --no-python-downloads  # core + tests
 ```
 
-The existing environment works offline. No activation script is needed.
+After setup, the core benchmarks work offline. No activation script is needed.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
@@ -60,7 +66,7 @@ The API test needs loopback access. Environments that prohibit local sockets can
 
 ## Optional local inference
 
-This workspace already includes the local dependency group. For a fresh installation, use the following **instead of** the core-only sync, which removes optional packages. Fetch commands download only missing pinned inputs and check their hashes. About 140 MB of model assets are cached. Everything after fetching runs offline.
+The local dependency group is optional. For a fresh installation, use the following **instead of** the core-only sync, which removes optional packages. Fetch commands download only missing pinned inputs and check their hashes. About 140 MB of model assets are cached. Everything after fetching runs offline.
 
 ```powershell
 $env:UV_CACHE_DIR = "$PWD\.cache\uv"

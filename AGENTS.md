@@ -1,6 +1,6 @@
 # Working in Clarion
 
-Read PROJECT_CONTEXT.md, STATUS.md, ROADMAP.md and the current request before changes. The first milestone ends at review. Follow the user's scope for later work.
+Read PROJECT_CONTEXT.md, STATUS.md, ROADMAP.md and the current request before changes. The owner authorizes routine pushes of tested milestones to https://github.com/tejaswaghere/Clarion on main. Verify the destination and identities, preserve history and avoid force pushes. Follow the user's scope for later work.
 
 * Use installed Python 3.12 and uv with project-local cache and environment as in README.md. Prefer D for generated assets on this machine. Avoid global configuration, redundant interpreters and large downloads.
 * Run `.\.venv\Scripts\python.exe -m pytest -q`, `.\.venv\Scripts\ruff.exe check .` and `.\.venv\Scripts\ruff.exe format --check .`. Run benchmarks as modules from the root. Regenerate recorded results only for intentional changes and review deltas.
