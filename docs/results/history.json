@@ -1,0 +1,753 @@
+{
+  "schema": 1,
+  "settings": 288,
+  "seed": null,
+  "summaries": [
+    {
+      "n": 1,
+      "method": "timing_only",
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.66427951,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 9.34375,
+          "regret": 1.27083333,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 9.34375,
+          "regret": 0.61523438,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.75": {
+          "cost": 9.34375,
+          "regret": 0.10677083,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        }
+      }
+    },
+    {
+      "n": 1,
+      "method": "empirical",
+      "mean": {
+        "cost": 8.87934028,
+        "regret": 0.19986979,
+        "latency": 6.99479167,
+        "questions": 0.72569444,
+        "replacements": 0.07291667
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.07291667,
+          "regret": 0.0,
+          "latency": 6.34895833,
+          "questions": 0.70833333,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.96484375,
+          "regret": 0.23632812,
+          "latency": 7.02473958,
+          "questions": 0.72135417,
+          "replacements": 0.109375
+        },
+        "0.75": {
+          "cost": 9.60026042,
+          "regret": 0.36328125,
+          "latency": 7.61067708,
+          "questions": 0.74739583,
+          "replacements": 0.109375
+        }
+      }
+    },
+    {
+      "n": 1,
+      "method": "smoothed",
+      "mean": {
+        "cost": 8.81499566,
+        "regret": 0.13552517,
+        "latency": 6.96603733,
+        "questions": 0.7421875,
+        "replacements": 0.07942708
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.3203125,
+          "regret": 0.24739583,
+          "latency": 6.53645833,
+          "questions": 0.73697917,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.80582682,
+          "regret": 0.0773112,
+          "latency": 6.93212891,
+          "questions": 0.74088542,
+          "replacements": 0.08203125
+        },
+        "0.75": {
+          "cost": 9.31884766,
+          "regret": 0.08186849,
+          "latency": 7.42952474,
+          "questions": 0.74869792,
+          "replacements": 0.15625
+        }
+      }
+    },
+    {
+      "n": 4,
+      "method": "timing_only",
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.66427951,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 9.34375,
+          "regret": 1.27083333,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 9.34375,
+          "regret": 0.61523438,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.75": {
+          "cost": 9.34375,
+          "regret": 0.10677083,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        }
+      }
+    },
+    {
+      "n": 4,
+      "method": "empirical",
+      "mean": {
+        "cost": 8.73489041,
+        "regret": 0.05541992,
+        "latency": 6.91996257,
+        "questions": 0.7291531,
+        "replacements": 0.06337484
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.07291667,
+          "regret": 0.0,
+          "latency": 6.34895833,
+          "questions": 0.70833333,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.837677,
+          "regret": 0.10916138,
+          "latency": 6.94810994,
+          "questions": 0.72654215,
+          "replacements": 0.10075378
+        },
+        "0.75": {
+          "cost": 9.29407756,
+          "regret": 0.05709839,
+          "latency": 7.46281942,
+          "questions": 0.75258382,
+          "replacements": 0.08937073
+        }
+      }
+    },
+    {
+      "n": 4,
+      "method": "smoothed",
+      "mean": {
+        "cost": 8.73166911,
+        "regret": 0.05219862,
+        "latency": 6.91030206,
+        "questions": 0.73765734,
+        "replacements": 0.07164171
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.125,
+          "regret": 0.05208333,
+          "latency": 6.37760417,
+          "questions": 0.72395833,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.81384277,
+          "regret": 0.08532715,
+          "latency": 6.92791494,
+          "questions": 0.73588053,
+          "replacements": 0.09224447
+        },
+        "0.75": {
+          "cost": 9.25616455,
+          "regret": 0.01918538,
+          "latency": 7.42538706,
+          "questions": 0.75313314,
+          "replacements": 0.12268066
+        }
+      }
+    },
+    {
+      "n": 16,
+      "method": "timing_only",
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.66427951,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 9.34375,
+          "regret": 1.27083333,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 9.34375,
+          "regret": 0.61523438,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.75": {
+          "cost": 9.34375,
+          "regret": 0.10677083,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        }
+      }
+    },
+    {
+      "n": 16,
+      "method": "empirical",
+      "mean": {
+        "cost": 8.69063553,
+        "regret": 0.01116505,
+        "latency": 6.87372435,
+        "questions": 0.7300995,
+        "replacements": 0.07489276
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.07291667,
+          "regret": 0.0,
+          "latency": 6.34895833,
+          "questions": 0.70833333,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.75828348,
+          "regret": 0.02976786,
+          "latency": 6.84961374,
+          "questions": 0.72721881,
+          "replacements": 0.11197229
+        },
+        "0.75": {
+          "cost": 9.24070646,
+          "regret": 0.00372729,
+          "latency": 7.42260099,
+          "questions": 0.75474635,
+          "replacements": 0.112706
+        }
+      }
+    },
+    {
+      "n": 16,
+      "method": "smoothed",
+      "mean": {
+        "cost": 8.68782279,
+        "regret": 0.0083523,
+        "latency": 6.87399444,
+        "questions": 0.73157995,
+        "replacements": 0.07326169
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.07552083,
+          "regret": 0.00260417,
+          "latency": 6.34895833,
+          "questions": 0.7109375,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.74844888,
+          "regret": 0.01993326,
+          "latency": 6.85000501,
+          "questions": 0.73067855,
+          "replacements": 0.10558033
+        },
+        "0.75": {
+          "cost": 9.23949865,
+          "regret": 0.00251949,
+          "latency": 7.42301998,
+          "questions": 0.75312378,
+          "replacements": 0.11420475
+        }
+      }
+    },
+    {
+      "n": 64,
+      "method": "timing_only",
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.66427951,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 9.34375,
+          "regret": 1.27083333,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 9.34375,
+          "regret": 0.61523438,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        },
+        "0.75": {
+          "cost": 9.34375,
+          "regret": 0.10677083,
+          "latency": 7.52083333,
+          "questions": 0.76041667,
+          "replacements": 0.0
+        }
+      }
+    },
+    {
+      "n": 64,
+      "method": "empirical",
+      "mean": {
+        "cost": 8.68160054,
+        "regret": 0.00213006,
+        "latency": 6.87071,
+        "questions": 0.72978988,
+        "replacements": 0.07359679
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.07291667,
+          "regret": 0.0,
+          "latency": 6.34895833,
+          "questions": 0.70833333,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.73464805,
+          "regret": 0.00613242,
+          "latency": 6.84148155,
+          "questions": 0.72752514,
+          "replacements": 0.10906734
+        },
+        "0.75": {
+          "cost": 9.23723692,
+          "regret": 0.00025776,
+          "latency": 7.4216901,
+          "questions": 0.75351117,
+          "replacements": 0.11172302
+        }
+      }
+    },
+    {
+      "n": 64,
+      "method": "smoothed",
+      "mean": {
+        "cost": 8.68165201,
+        "regret": 0.00218152,
+        "latency": 6.8702262,
+        "questions": 0.73008048,
+        "replacements": 0.07337704
+      },
+      "by_rate": {
+        "0.0": {
+          "cost": 8.07291667,
+          "regret": 0.0,
+          "latency": 6.34895833,
+          "questions": 0.70833333,
+          "replacements": 0.0
+        },
+        "0.25": {
+          "cost": 8.73480244,
+          "regret": 0.00628682,
+          "latency": 6.84003018,
+          "questions": 0.72839694,
+          "replacements": 0.10840809
+        },
+        "0.75": {
+          "cost": 9.23723692,
+          "regret": 0.00025775,
+          "latency": 7.4216901,
+          "questions": 0.75351117,
+          "replacements": 0.11172302
+        }
+      }
+    }
+  ],
+  "drift": [
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 1,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.10677083,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 1,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 10.11328125,
+        "regret": 0.87630208,
+        "latency": 7.79036458,
+        "questions": 0.72135417,
+        "replacements": 0.328125
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 1,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.48258464,
+        "regret": 0.24560547,
+        "latency": 7.44482422,
+        "questions": 0.74088542,
+        "replacements": 0.24609375
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 4,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.10677083,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 4,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.76144409,
+        "regret": 0.52446493,
+        "latency": 7.61150106,
+        "questions": 0.72654215,
+        "replacements": 0.30226135
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 4,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.62514242,
+        "regret": 0.38816325,
+        "latency": 7.52292124,
+        "questions": 0.73588053,
+        "replacements": 0.2767334
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 16,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.10677083,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 16,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.78955648,
+        "regret": 0.55257732,
+        "latency": 7.58024715,
+        "questions": 0.72721881,
+        "replacements": 0.33591687
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 16,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.68642418,
+        "regret": 0.44944502,
+        "latency": 7.5231337,
+        "questions": 0.73067855,
+        "replacements": 0.31674098
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 64,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.10677083,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 64,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.6974236,
+        "regret": 0.46044443,
+        "latency": 7.53600942,
+        "questions": 0.72752514,
+        "replacements": 0.32720202
+      }
+    },
+    {
+      "historical": 0.25,
+      "current": 0.75,
+      "n": 64,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.69127986,
+        "regret": 0.45430069,
+        "latency": 7.529202,
+        "questions": 0.72839694,
+        "replacements": 0.32522427
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 1,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.61523438,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 1,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.21744792,
+        "regret": 0.48893229,
+        "latency": 7.35546875,
+        "questions": 0.74739583,
+        "replacements": 0.03645833
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 1,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 8.94742839,
+        "regret": 0.21891276,
+        "latency": 7.11279297,
+        "questions": 0.74869792,
+        "replacements": 0.05208333
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 4,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.61523438,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 4,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.10419718,
+        "regret": 0.37568156,
+        "latency": 7.28591919,
+        "questions": 0.75258382,
+        "replacements": 0.02979024
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 4,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.00345866,
+        "regret": 0.27494303,
+        "latency": 7.18446604,
+        "questions": 0.75313314,
+        "replacements": 0.04089355
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 16,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.61523438,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 16,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.02005874,
+        "regret": 0.29154311,
+        "latency": 7.20355441,
+        "questions": 0.75474635,
+        "replacements": 0.03756867
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 16,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.01538048,
+        "regret": 0.28686486,
+        "latency": 7.20049866,
+        "questions": 0.75312378,
+        "replacements": 0.03806825
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 64,
+      "method": "timing_only",
+      "settings": 96,
+      "mean": {
+        "cost": 9.34375,
+        "regret": 0.61523438,
+        "latency": 7.52083333,
+        "questions": 0.76041667,
+        "replacements": 0.0
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 64,
+      "method": "empirical",
+      "settings": 96,
+      "mean": {
+        "cost": 9.01856788,
+        "regret": 0.29005226,
+        "latency": 7.20302203,
+        "questions": 0.75351117,
+        "replacements": 0.03724101
+      }
+    },
+    {
+      "historical": 0.75,
+      "current": 0.25,
+      "n": 64,
+      "method": "smoothed",
+      "settings": 96,
+      "mean": {
+        "cost": 9.01856788,
+        "regret": 0.29005225,
+        "latency": 7.20302203,
+        "questions": 0.75351117,
+        "replacements": 0.03724101
+      }
+    }
+  ]
+}

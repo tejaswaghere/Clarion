@@ -1,5 +1,7 @@
 # Unreleased
 
+Tested raw and smoothed historical correction rates against stable and shifting simulated behavior.
+
 Added a permission-aware scheduling rule for temporary drafts, an independent event simulation and interactive comparisons across 576 settings.
 
 Licensed the original code under Apache 2.0 and included license metadata in Python distributions.
