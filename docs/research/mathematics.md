@@ -1,0 +1,31 @@
+# From intent to a decision
+
+The finite world contains mutually exclusive hypotheses h, each with assumed mass p(h). Intent IDs are unique. A duplicate must be reconciled upstream. A missing interpretation has no modeled mass. A zero-weight entry remains in the declared support. Use explicit normalization for weights and strict validation for probabilities (absolute sum tolerance 1e-12).
+
+## Uncertainty
+
+* Shannon entropy in bits is H(p) = −Σ p log₂ p, with zero terms omitted. Normalize by log₂ n for n declared categories, returning zero for one.
+* For deterministic action f, P(a) = Σ over h with f(h)=a of p(h). Action entropy is H(P). The largest action mass is max P(a).
+* Independent draws disagree with probability D = 1 − Σ P(a)² = 2Σ over i<j of PᵢPⱼ. The pair sum preserves tiny minority probabilities. D differs from the chance the modal choice is wrong, 1 − max P(a).
+
+Example AAB with equal metric priors has 1.585 intent bits, 0.918 action bits, D = 4/9 and modal error 1/3. AAA has the same intent entropy and zero action risk for correct selection.
+
+## Decision rule
+
+Rows of L are eligible actions, columns are intents. L is finite and nonnegative. Risk R(a) = Σ p(h)L(a,h). With utility U = −L, maximizing expected utility minimizes risk. B(p) = min R(a). Ties use the first row. Eligibility must be enforced separately before optimization.
+
+Perfect information has gross value EVPI = B(p) − Σ p(h) min_a L(a,h). A perfect answer need not remove irreducible loss. For equally likely columns and rows (1,6) and (3,2), B = 2.5 and perfect risk = 1.5.
+
+For a channel T with one reply distribution per intent, reply probability m(r) = Σ p(h)T(r|h). Bayes gives p(h|r) = p(h)T(r|h)/m(r). Skip impossible replies. Optimize again after each reply.
+
+* Expected information gain = H(p) − Σ m(r) H(p|r), in bits.
+* Gross EVSI = B(p) − Σ m(r) B(p|r). With the same actions, 0 ≤ EVSI ≤ EVPI. A rational agent can ignore a signal and a perfect observer can simulate it.
+* Net EVSI = gross EVSI − question cost. The brief includes cost in EVSI. The API returns gross value and subtracts cost once via `net_value`. Ask only for a positive difference, treating relative differences up to 1e-12 as ties. The gain policy uses a 1e-12 bit threshold.
+
+For two equally likely outcomes, unit error and 75% truthful symmetric replies, initial risk is 0.5, residual risk 0.25 and gross EVSI 0.25. A cost of 0.30 rules out asking despite positive gain. In the video task with a perfect response, ask if wrong cost × (1 − max P(a)) exceeds ask cost. If a fraction b of replies independently erase the answer, multiply the benefit by 1 − b.
+
+## Evaluation and calibration
+
+Regret relative to a specified oracle is U(oracle) − U(policy). A free true-intent oracle has zero cost here, so this regret equals expected cost. A fair observable-state oracle instead pays for questions. It is optimal only under the stipulated channel, loss and horizon.
+
+Calibration asks whether predicted frequencies match observed frequencies. Future checks include multiclass Brier score Σ(pᵢ − yᵢ)² per one-hot target, negative log probability of the true intent and bin-weighted absolute accuracy/confidence gaps (ECE). A missing truth gives infinite log loss. Report coverage separately before any smoothing. Use held-out groups and reliability plots. Current priors are synthetic. One-step value ignores future options, dependence between questions, changing intent and the cost of stale state.

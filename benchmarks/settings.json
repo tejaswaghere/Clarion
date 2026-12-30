@@ -1,0 +1,11 @@
+{
+  "uniform": {},
+  "views_heavy": {"prior": [0.85, 0.10, 0.05]},
+  "moderate_cost": {"ask": 0.4},
+  "expensive": {"ask": 0.8},
+  "high_stakes": {"ask": 0.8, "wrong": 10},
+  "missing_watch": {"omit_watch": true},
+  "incomplete": {"incomplete": 0.8},
+  "noisy": {"noise": 0.3},
+  "correlated": {"shared": 0.75}
+}
