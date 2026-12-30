@@ -1,7 +1,7 @@
 """Bounded Bayesian planning for conditionally independent, single-use observations."""
 
 from dataclasses import dataclass
-from math import fsum, isfinite
+from math import fsum, isclose, isfinite
 
 from .decision import Matrix, Vector, information, minimum_risk, validate
 
@@ -96,7 +96,7 @@ def solve(
                 branches.append((label, child))
                 terms.append(observation.probability * child.risk)
             value = fsum(terms)
-            if value < best.risk - 1e-12:
+            if value < best.risk and not isclose(value, best.risk, rel_tol=1e-14):
                 best = Policy(source.name, p, value, tuple(branches))
         return best
 

@@ -1,0 +1,3377 @@
+{
+  "schema": 1,
+  "summary": {
+    "early": {
+      "correct": 20,
+      "before": 0,
+      "reads": 22,
+      "work": 84
+    },
+    "progressive": {
+      "correct": 20,
+      "before": 40,
+      "reads": 24,
+      "work": 92
+    },
+    "restart": {
+      "correct": 20,
+      "before": 40,
+      "reads": 26,
+      "work": 108
+    }
+  },
+  "rows": [
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "none",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        100
+      ],
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "none",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        100
+      ],
+      "before": 3,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "none",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        100
+      ],
+      "before": 3,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "correct",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        100
+      ],
+      "before": 0,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "correct",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        100
+      ],
+      "before": 3,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "correct",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        100
+      ],
+      "before": 3,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "refresh",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        110
+      ],
+      "before": 0,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "refresh",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        110
+      ],
+      "before": 3,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "refresh",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        110
+      ],
+      "before": 3,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "2"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "revoke",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "revoke",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "revoke",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "blank",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 0,
+      "work": 0,
+      "events": [
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "blank",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 3,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "regional",
+      "change": "blank",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 3,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "none",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        100
+      ],
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "none",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        100
+      ],
+      "before": 3,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "none",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        100
+      ],
+      "before": 3,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "correct",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        100
+      ],
+      "before": 0,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "correct",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        100
+      ],
+      "before": 3,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "correct",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        100
+      ],
+      "before": 3,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "refresh",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        110
+      ],
+      "before": 0,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "refresh",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        110
+      ],
+      "before": 3,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "refresh",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        110
+      ],
+      "before": 3,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "2"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "revoke",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "revoke",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "revoke",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "blank",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 0,
+      "work": 0,
+      "events": [
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "blank",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 3,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "common",
+      "first": "finance",
+      "change": "blank",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 3,
+      "reads": 1,
+      "work": 3,
+      "events": [
+        {
+          "event": "read",
+          "inputs": [
+            "shared",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "none",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        35
+      ],
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "none",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        35
+      ],
+      "before": 1,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "none",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        35
+      ],
+      "before": 1,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "correct",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        150
+      ],
+      "before": 0,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "correct",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        150
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "correct",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        150
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "refresh",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        45
+      ],
+      "before": 0,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "refresh",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        45
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "refresh",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        45
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "2"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "revoke",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "revoke",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "revoke",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "regional"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "blank",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 0,
+      "work": 0,
+      "events": [
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "blank",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 0,
+      "work": 1,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "regional",
+      "change": "blank",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 0,
+      "work": 1,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "none",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        150
+      ],
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "none",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        150
+      ],
+      "before": 1,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "none",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        150
+      ],
+      "before": 1,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "correct",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        35
+      ],
+      "before": 0,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "correct",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        35
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "correct",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "regional",
+        35
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "correct"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "regional",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "regional"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "refresh",
+      "mode": "early",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        160
+      ],
+      "before": 0,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "refresh",
+      "mode": "progressive",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        160
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 7,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "2"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "refresh",
+      "mode": "restart",
+      "correct": true,
+      "draft": [
+        "Sales",
+        "finance",
+        160
+      ],
+      "before": 1,
+      "reads": 2,
+      "work": 8,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "refresh"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "2"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "revoke",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "revoke",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 1,
+      "work": 4,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "revoke",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 1,
+      "work": 5,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": "finance"
+        },
+        {
+          "event": "read",
+          "inputs": [
+            "finance",
+            "1"
+          ]
+        },
+        {
+          "event": "sum",
+          "inputs": []
+        },
+        {
+          "event": "render",
+          "inputs": [
+            "finance"
+          ]
+        },
+        {
+          "event": "revoke"
+        },
+        {
+          "event": "invalidate",
+          "step": "template"
+        },
+        {
+          "event": "invalidate",
+          "step": "read"
+        },
+        {
+          "event": "invalidate",
+          "step": "sum"
+        },
+        {
+          "event": "invalidate",
+          "step": "render"
+        },
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "blank",
+      "mode": "early",
+      "correct": true,
+      "draft": null,
+      "before": 0,
+      "reads": 0,
+      "work": 0,
+      "events": [
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "blank",
+      "mode": "progressive",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 0,
+      "work": 1,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    },
+    {
+      "scope": "restricted",
+      "first": "finance",
+      "change": "blank",
+      "mode": "restart",
+      "correct": true,
+      "draft": null,
+      "before": 1,
+      "reads": 0,
+      "work": 1,
+      "events": [
+        {
+          "event": "template",
+          "inputs": [
+            "sales"
+          ]
+        },
+        {
+          "event": "ask",
+          "reply": null
+        }
+      ]
+    }
+  ]
+}
