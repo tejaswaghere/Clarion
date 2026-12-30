@@ -1,5 +1,7 @@
 # Unreleased
 
+Licensed the original code under Apache 2.0 and included license metadata in Python distributions.
+
 Added stateful synthetic sales reports with audience constraints, snapshot invalidation and permission revocation. Extended CI to Linux and Windows.
 
 Added bounded planning over imperfect information sources, a CLI for branching on observations and a separate document reporting benchmark.

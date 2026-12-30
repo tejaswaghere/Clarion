@@ -2,6 +2,8 @@
 
 [![Checks](https://github.com/tejaswaghere/Clarion/actions/workflows/checks.yml/badge.svg)](https://github.com/tejaswaghere/Clarion/actions/workflows/checks.yml)
 
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 **AI agents that know when to ask and when to act.**
 
 Clarion is a Python research prototype for choosing when to ask a question, look up evidence, continue shared work or hold a decision. The core runs offline with the standard library. All tool effects are simulated.
@@ -83,3 +85,7 @@ The reply reduces expected loss by 0.25. Paying 0.30 would increase total cost.
 - Read the [mathematics](docs/research/mathematics.md), [prior work](docs/research/related_work.md), [roadmap](ROADMAP.md) and [current status](STATUS.md).
 
 Created by [Tejas Waghere](https://github.com/tejaswaghere). Clarion is a working name. The local package uses `clarion_engine` and has no published PyPI release.
+
+## License
+
+Copyright 2026 Tejas Waghere. Clarion's original code is licensed under the [Apache License, Version 2.0](LICENSE). External data, model weights and dependencies retain their own licenses. See [third-party materials](docs/decisions/0002-external.md) for the optional research inputs.

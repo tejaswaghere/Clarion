@@ -19,4 +19,4 @@ Set-Location D:\Clarion
 .\.venv\Scripts\clarion.exe replay docs/results/workflows.json calendar/correction/1
 ```
 
-See [README](README.md) for inference, checks and replay. Future research should hold out entire task templates and domains, add unseen interpretations, test varying evidence reliability and compare another model under a fixed compute budget. Current tools simulate records and consume predeclared options. A production tool adapter, broad language support, stable API and public release remain deferred. Confirm final naming, license and publication intent before external release.
+See [README](README.md) for inference, checks and replay. Future research should hold out entire task templates and domains, add unseen interpretations, test varying evidence reliability and compare another model under a fixed compute budget. Current tools simulate records and consume predeclared options. A production tool adapter, broad language support, stable API and public release remain deferred. Original code uses [Apache 2.0](LICENSE). Confirm final naming and publication intent before a package release.

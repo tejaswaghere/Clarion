@@ -11,6 +11,6 @@
 | 6 · Evaluation | One external protocol tested | Review external licenses, reproduce compatible baselines, run paired ablations and report uncertainty and failures |
 | 7 · Developer tools | Experimental CLI and replay | Stable SDK, CLI, configuration, versioned traces, replay and integration examples |
 | 8 · Demonstration | Local API and offline explorer tested | Local API and interactive plan, timing and cost comparisons validated against recorded runs |
-| 9 · Release readiness | Deferred | Confirm name, licenses, clean installation, documentation and release approval before publication |
+| 9 · Release readiness | Apache 2.0 selected | Confirm name, third-party terms, clean installation, documentation and release approval before publication |
 
 The document decision grid and stateful access fixtures are operational. Grow toward 200 validated cases if diversity warrants it. Investigate reinforcement learning only after simpler baselines provide a measurable target.

@@ -3,7 +3,13 @@ name = "clarion-engine"
 version = "0.1.0"
 description = "Finite decision experiments for clarification under uncertainty"
 requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "Tejas Waghere"}]
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/tejaswaghere/Clarion"
 
 [project.scripts]
 clarion = "clarion_engine.cli:main"

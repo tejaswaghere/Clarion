@@ -22,5 +22,6 @@ jobs:
       - run: uv run --no-sync ruff check .
       - run: uv run --no-sync ruff format --check .
       - run: uv run --no-sync python -m pytest -q
-      - run: uv build --wheel
+      - run: uv build
+      - run: uv run --no-sync python scripts/check_distributions.py
       - run: uv run --no-sync clarion plan examples/report.json --observe ask=blank --observe lookup=finance
