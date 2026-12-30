@@ -6,7 +6,13 @@ Clarion is a working name for a local decision-theory experiment. Suppose “bes
 
 **Implemented** — a dependency-free Python library for finite decisions, seven experimental policies and a reproducible simulator. [The uniform run](docs/results/video.md) selected correctly in all 81 cases with 72 questions by comparing all winners. A cost-aware rule tied it. [See when the policies diverge](docs/results/analysis.md).
 
-**Planned** — stateful mock tools, independent permission checks, intent generation, progressive work and plan repair. There is no live agent, model integration or frontend. This is unpublished research software.
+## Stateful decision explorer
+
+[Open the offline report](docs/results/explorer.html) in a browser. Switch paired scenarios to see which evidence, permissions or corrections change the result. Select a policy to inspect its steps. Adjust the timing controls to compare asking early with waiting for useful work.
+
+[48-case simulation](docs/results/workflows-notes.md) · [Model experiments](docs/results/model-notes.md) · [External protocol](docs/decisions/0002-external.md)
+
+The experimental SDK and CLI consume **structured requests** with candidate options and explicit simulated grants. They do not access real tools. The optional CPU model ranks supplied candidates and proposes lists in isolated experiments. An exact policy outperformed the learned timing tree on its synthetic grid. The simple disagreement rule made fewer workflow errors than utility optimization. Read the linked results before choosing a policy. A live agent, stable API and public release remain planned.
 
 ## Run in VS Code
 
@@ -14,7 +20,7 @@ Open this folder and select `.venv\Scripts\python.exe` as the Python interpreter
 
 ```powershell
 $env:UV_CACHE_DIR = "$PWD\.cache\uv"
-uv sync --locked --python 3.12 --no-python-downloads
+uv sync --locked --python 3.12 --no-python-downloads  # core + tests
 ```
 
 The existing environment works offline. No activation script is needed.
@@ -27,6 +33,45 @@ The existing environment works offline. No activation script is needed.
 ```
 
 Open `artifacts/replay/video.md`. Omit `--output` to regenerate the recorded [table](docs/results/video.md) and [JSON](docs/results/video.json). To vary costs, copy [settings](benchmarks/settings.json) and pass `--config path/to/settings.json`. On Linux or macOS use `.venv/bin/python` and `.venv/bin/ruff`. The library targets Python 3.11+, tested locally on 3.12.
+
+## Stateful commands
+
+Run from the project root. The executable installed by uv also works as `python -m clarion_engine.cli`.
+
+```powershell
+.\.venv\Scripts\clarion.exe analyze examples/meeting.json
+.\.venv\Scripts\clarion.exe replay docs/results/workflows.json calendar/correction/1
+.\.venv\Scripts\python.exe -m benchmarks.workflows --output artifacts/replay
+```
+
+Replay displays stored events. Regenerating runs exercises the policy again. Use `python -m benchmarks.timing` to regenerate the learned timing experiment and `python -m benchmarks.report` to rebuild the offline explorer from recorded results. The optional report test uses Node with `npm.cmd install --prefix .cache/report-test --cache .cache/npm --ignore-scripts --no-audit --no-fund jsdom@26.1.0` followed by `node scripts/test-report.cjs`.
+
+## Local preview
+
+Start the read-only preview with `.\.venv\Scripts\python.exe -m benchmarks.preview`. Visit http://127.0.0.1:8765/ or use another terminal to evaluate a structured scenario. Stop with Ctrl+C. The server accepts JSON requests up to 16 KiB and 16 options. It binds only to loopback. Do not expose this development server to a network.
+
+```powershell
+$request = Get-Content -Raw examples/meeting.json | ConvertFrom-Json
+$body = @{request=$request; policy="utility"} | ConvertTo-Json -Depth 6
+Invoke-RestMethod -Uri http://127.0.0.1:8765/v1/analyze -Method Post -ContentType application/json -Body $body
+```
+
+The API test needs loopback access. Environments that prohibit local sockets can run `python -m pytest -q --ignore=tests/test_preview.py` for the remaining tests.
+
+## Optional local inference
+
+This workspace already includes the local dependency group. For a fresh installation, use the following **instead of** the core-only sync, which removes optional packages. Fetch commands download only missing pinned inputs and check their hashes. About 140 MB of model assets are cached. Everything after fetching runs offline.
+
+```powershell
+$env:UV_CACHE_DIR = "$PWD\.cache\uv"
+uv sync --locked --group local --python 3.12 --no-python-downloads
+.\.venv\Scripts\python.exe -m benchmarks.fetch model
+.\.venv\Scripts\python.exe -m benchmarks.fetch data
+.\.venv\Scripts\python.exe -m benchmarks.workflows --model --output artifacts/replay
+.\.venv\Scripts\python.exe -m benchmarks.delegation --output artifacts/new-trial
+```
+
+The external runner requires a fresh log path to preserve previous attempts. For intentional regeneration of the tracked local studies run `python -m benchmarks.calibration`, `python -m benchmarks.generation` and `python -m benchmarks.generation --constrained` with the project interpreter. Check the model notes for provenance and limits. Model text is untrusted research data. Never execute it.
 
 ## A small decision
 

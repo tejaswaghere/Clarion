@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "model": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "calls": 8,
+  "valid": 0,
+  "exact": 0,
+  "recall": 0.0,
+  "prompt_tokens": 620,
+  "completion_tokens": 227,
+  "rows": [
+    {
+      "instruction": "Pick the video with the best performance",
+      "text": "The video with the best performance is \"Watch Time\" and the video with the best performance is \"Shares\".",
+      "prompt_tokens": 73,
+      "completion_tokens": 24,
+      "stopped": true,
+      "parsed": [],
+      "expected": [
+        "views",
+        "shares",
+        "watch time"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Pick the video with the highest number of views",
+      "text": "pick the video with the highest number of views",
+      "prompt_tokens": 75,
+      "completion_tokens": 10,
+      "stopped": true,
+      "parsed": [],
+      "expected": [
+        "views"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Pick the video with the highest number of shares",
+      "text": "pick the video with the highest number of shares",
+      "prompt_tokens": 75,
+      "completion_tokens": 10,
+      "stopped": true,
+      "parsed": [],
+      "expected": [
+        "shares"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Pick the video with the longest total viewing time",
+      "text": "pick the video with the longest total viewing time",
+      "prompt_tokens": 75,
+      "completion_tokens": 10,
+      "stopped": true,
+      "parsed": [],
+      "expected": [
+        "watch time"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Schedule a meeting with Rahul",
+      "text": "Rahul Shah is a person who is a member of the Bharatiya Janata Party (BJP). Rahul Patel is a person who is a member of the Bharatiya Janata Party (BJP).",
+      "prompt_tokens": 79,
+      "completion_tokens": 48,
+      "stopped": true,
+      "parsed": [],
+      "expected": [
+        "Rahul Shah",
+        "Rahul Jain",
+        "Rahul Patel"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Schedule a meeting with Shah, Rahul",
+      "text": "Here is a JSON array of the requested list:\n\n```json\n[\n  {\n    \"name\": \"Rahul Shah\",\n    \"age\": 30,\n    \"address\": \"20000-2",
+      "prompt_tokens": 81,
+      "completion_tokens": 48,
+      "stopped": false,
+      "parsed": [],
+      "expected": [
+        "Rahul Shah"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Schedule a meeting with Jain, Rahul",
+      "text": "JSON array: [[\"Rahul Shah\", \"Rahul Patel\"], [\"Rahul Patel\", \"Rahul Shah\"]]",
+      "prompt_tokens": 81,
+      "completion_tokens": 29,
+      "stopped": true,
+      "parsed": [],
+      "expected": [
+        "Rahul Jain"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Schedule a meeting with Patel, Rahul",
+      "text": "List all plausible interpretations of this request.\n\nResponse:\n\nRahul Shah is a Pakistani-American lawyer who is also a member of the Indian National Congress Party. He is a member of the Indian National Congress Party and is",
+      "prompt_tokens": 81,
+      "completion_tokens": 48,
+      "stopped": false,
+      "parsed": [],
+      "expected": [
+        "Rahul Patel"
+      ],
+      "exact": false,
+      "recall": 0.0
+    }
+  ]
+}

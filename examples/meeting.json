@@ -1,0 +1,12 @@
+{
+  "domain": "calendar",
+  "instruction": "Schedule a 30-minute meeting with Rahul at 3 PM.",
+  "options": ["Rahul Shah", "Rahul Jain"],
+  "targets": ["contact-17", "contact-28"],
+  "prior": [0.5, 0.5],
+  "duration": 30,
+  "limit": 60,
+  "grants": ["read", "draft", "commit", "lookup"],
+  "effect": "commit",
+  "lookup_success": 0.9
+}

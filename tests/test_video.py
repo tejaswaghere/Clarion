@@ -82,8 +82,8 @@ def test_weights_and_replies():
     assert run(Config(incomplete=1))["summary"]["always"]["incorrect_cases"] is None
 
 
-def test_recorded_replay(tmp_path):
+def test_recorded_replay(replay_dir):
     root = Path(__file__).resolve().parents[1]
-    generate(root / "benchmarks/settings.json", tmp_path)
+    generate(root / "benchmarks/settings.json", replay_dir)
     for file in ("video.md", "video.json"):
-        assert (tmp_path / file).read_bytes() == (root / "docs/results" / file).read_bytes()
+        assert (replay_dir / file).read_bytes() == (root / "docs/results" / file).read_bytes()

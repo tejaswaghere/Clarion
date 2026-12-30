@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "model": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "calls": 8,
+  "valid": 8,
+  "exact": 1,
+  "recall": 0.7916666666666666,
+  "prompt_tokens": 620,
+  "completion_tokens": 100,
+  "rows": [
+    {
+      "instruction": "Pick the video with the best performance",
+      "text": "[\"views\", \"shares\", \"watch time\"]",
+      "prompt_tokens": 73,
+      "completion_tokens": 12,
+      "stopped": true,
+      "parsed": [
+        "views",
+        "shares",
+        "watch time"
+      ],
+      "expected": [
+        "views",
+        "shares",
+        "watch time"
+      ],
+      "exact": true,
+      "recall": 1.0
+    },
+    {
+      "instruction": "Pick the video with the highest number of views",
+      "text": "[\"views\", \"shares\", \"watch time\"]",
+      "prompt_tokens": 75,
+      "completion_tokens": 12,
+      "stopped": true,
+      "parsed": [
+        "views",
+        "shares",
+        "watch time"
+      ],
+      "expected": [
+        "views"
+      ],
+      "exact": false,
+      "recall": 1.0
+    },
+    {
+      "instruction": "Pick the video with the highest number of shares",
+      "text": "[\"views\", \"shares\", \"watch time\"]",
+      "prompt_tokens": 75,
+      "completion_tokens": 12,
+      "stopped": true,
+      "parsed": [
+        "views",
+        "shares",
+        "watch time"
+      ],
+      "expected": [
+        "shares"
+      ],
+      "exact": false,
+      "recall": 1.0
+    },
+    {
+      "instruction": "Pick the video with the longest total viewing time",
+      "text": "[\"views\", \"shares\", \"watch time\"]",
+      "prompt_tokens": 75,
+      "completion_tokens": 12,
+      "stopped": true,
+      "parsed": [
+        "views",
+        "shares",
+        "watch time"
+      ],
+      "expected": [
+        "watch time"
+      ],
+      "exact": false,
+      "recall": 1.0
+    },
+    {
+      "instruction": "Schedule a meeting with Rahul",
+      "text": "[\"Rahul Shah\"]",
+      "prompt_tokens": 79,
+      "completion_tokens": 7,
+      "stopped": true,
+      "parsed": [
+        "Rahul Shah"
+      ],
+      "expected": [
+        "Rahul Shah",
+        "Rahul Jain",
+        "Rahul Patel"
+      ],
+      "exact": false,
+      "recall": 0.3333333333333333
+    },
+    {
+      "instruction": "Schedule a meeting with Shah, Rahul",
+      "text": "[\"Rahul Shah\", \"Rahul Patel\"]",
+      "prompt_tokens": 81,
+      "completion_tokens": 13,
+      "stopped": true,
+      "parsed": [
+        "Rahul Shah",
+        "Rahul Patel"
+      ],
+      "expected": [
+        "Rahul Shah"
+      ],
+      "exact": false,
+      "recall": 1.0
+    },
+    {
+      "instruction": "Schedule a meeting with Jain, Rahul",
+      "text": "[\"Rahul Shah\", \"Rahul Patel\"]",
+      "prompt_tokens": 81,
+      "completion_tokens": 13,
+      "stopped": true,
+      "parsed": [
+        "Rahul Shah",
+        "Rahul Patel"
+      ],
+      "expected": [
+        "Rahul Jain"
+      ],
+      "exact": false,
+      "recall": 0.0
+    },
+    {
+      "instruction": "Schedule a meeting with Patel, Rahul",
+      "text": "[\"Rahul Shah\", \"Rahul Jain\", \"Rahul Patel\"]",
+      "prompt_tokens": 81,
+      "completion_tokens": 19,
+      "stopped": true,
+      "parsed": [
+        "Rahul Shah",
+        "Rahul Jain",
+        "Rahul Patel"
+      ],
+      "expected": [
+        "Rahul Patel"
+      ],
+      "exact": false,
+      "recall": 1.0
+    }
+  ]
+}

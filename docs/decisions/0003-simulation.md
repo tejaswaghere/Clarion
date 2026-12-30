@@ -1,0 +1,5 @@
+# 0003 · Keep effects symbolic and model scores replaceable
+
+Accepted 2026-12-31. A real integration would conflate policy mistakes with tool failures. A single predicted label would conceal invalid or stale work. Use immutable public requests, independent private responses and expected results, and a stateful mock executor. Cache only repeatable steps whose entire dependency chain matches. Reject unauthorized and out-of-order calls even if a policy proposes one. The schema assumes a fixed source snapshot within an episode. Dynamic external state remains out of scope.
+
+Preserve the original video grid. Use independent deterministic tests for stateful policies. Use optional local ONNX for scoring and bounded list generation, without passing its text to execution. Keep the exact rule as the reference. [Experiments](../results/workflows-notes.md) show avoidable errors from model priors and measurable wasted work after unanswered questions. A permission label predicted by a model can never provide a grant.

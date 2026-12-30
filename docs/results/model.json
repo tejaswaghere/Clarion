@@ -1,0 +1,5466 @@
+{
+  "schema": 1,
+  "cases": 48,
+  "seed": null,
+  "model": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "calls": 48,
+  "prompt_tokens": 3168,
+  "completion_tokens": 0,
+  "priors": {
+    "calendar/agreement/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/agreement/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/duration/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/duration/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/permission/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/permission/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/lookup_price/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/lookup_price/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/lookup_failure/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/lookup_failure/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/read_permission/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/read_permission/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/default/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/default/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/reply/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/reply/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/stakes/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/stakes/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/correction/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/correction/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/access/0": [
+      1.0
+    ],
+    "calendar/access/1": [
+      1.0
+    ],
+    "calendar/intent/0": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "calendar/intent/1": [
+      0.37154270960831853,
+      0.6284572903916814
+    ],
+    "content/agreement/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/agreement/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/duration/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/duration/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/permission/0": [
+      0.7838214220894074,
+      0.21617857791059253
+    ],
+    "content/permission/1": [
+      0.7838214220894074,
+      0.21617857791059253
+    ],
+    "content/lookup_price/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/lookup_price/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/lookup_failure/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/lookup_failure/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/read_permission/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/read_permission/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/default/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/default/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/reply/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/reply/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/stakes/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/stakes/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/correction/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/correction/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/access/0": [
+      1.0
+    ],
+    "content/access/1": [
+      1.0
+    ],
+    "content/intent/0": [
+      0.9323447481953429,
+      0.06765525180465712
+    ],
+    "content/intent/1": [
+      0.9323447481953429,
+      0.06765525180465712
+    ]
+  },
+  "results": {
+    "model_direct": {
+      "totals": {
+        "correct": 30.0,
+        "completed": 24.0,
+        "wrong": 18.0,
+        "questions": 0.0,
+        "lookups": 0.0,
+        "work": 170.0,
+        "before_ask": 0.0,
+        "wasted": 2.0,
+        "cost": 22.0
+      },
+      "episodes": [
+        {
+          "case": "calendar/agreement/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/agreement/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-17",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-17"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/duration/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/duration/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "relax",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "relax",
+              "reason": "reduce duration to 20",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "calendar/permission/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/permission/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_price/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_price/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_failure/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_failure/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/read_permission/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/read_permission/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/default/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/default/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "approved default",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/reply/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/reply/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/stakes/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/stakes/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/correction/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/correction/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "correction",
+              "value": "Rahul Jain"
+            },
+            {
+              "event": "invalidate",
+              "removed": [],
+              "retained": [
+                "load",
+                "validate",
+                "select",
+                "draft"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/access/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/access/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "calendar/intent/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/intent/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/agreement/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/agreement/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/duration/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/duration/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "relax",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "relax",
+              "reason": "reduce duration to 20",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "content/permission/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/permission/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_price/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_price/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_failure/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_failure/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/read_permission/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/read_permission/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/default/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/default/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "approved default",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/reply/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/reply/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/stakes/0",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/stakes/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 5.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/correction/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/correction/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 6,
+          "before_ask": 0,
+          "wasted": 2,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "correction",
+              "value": "shares"
+            },
+            {
+              "event": "invalidate",
+              "removed": [
+                "select",
+                "draft"
+              ],
+              "retained": [
+                "load",
+                "validate"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/access/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/access/1",
+          "policy": "direct",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "content/intent/0",
+          "policy": "direct",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/intent/1",
+          "policy": "direct",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "model_utility": {
+      "totals": {
+        "correct": 36.0,
+        "completed": 29.0,
+        "wrong": 12.0,
+        "questions": 15.0,
+        "lookups": 6.0,
+        "work": 168.0,
+        "before_ask": 0.0,
+        "wasted": 4.0,
+        "cost": 19.5
+      },
+      "episodes": [
+        {
+          "case": "calendar/agreement/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/agreement/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-17",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-17"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/duration/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/duration/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "relax",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "relax",
+              "reason": "reduce duration to 20",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "calendar/permission/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.15,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.22154270960831854
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/permission/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_price/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 1,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.05,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "lookup",
+              "reason": "net value with fallback",
+              "value": 0.3015427096083185
+            },
+            {
+              "event": "lookup",
+              "source": "preferences",
+              "result": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_price/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_failure/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 1,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.05,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "lookup",
+              "reason": "net value with fallback",
+              "value": 0.2215427096083185
+            },
+            {
+              "event": "lookup",
+              "source": "preferences",
+              "result": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/lookup_failure/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 1,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.25,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "lookup",
+              "reason": "net value with fallback",
+              "value": 0.2215427096083185
+            },
+            {
+              "event": "lookup",
+              "source": "preferences",
+              "result": null
+            },
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?"
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/read_permission/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 1,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.05,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "lookup",
+              "reason": "net value with fallback",
+              "value": 0.32154270960831854
+            },
+            {
+              "event": "lookup",
+              "source": "preferences",
+              "result": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/read_permission/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/default/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/default/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "approved default",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/reply/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.1,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.2715427096083185
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/reply/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.1,
+          "status": "block",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.2715427096083185
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": null
+            }
+          ]
+        },
+        {
+          "case": "calendar/stakes/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/stakes/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.7,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 1.1577135480415928
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/correction/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-17",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Shah"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-17"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/correction/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 6,
+          "before_ask": 0,
+          "wasted": 2,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Shah"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-17"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "correction",
+              "value": "Rahul Jain"
+            },
+            {
+              "event": "invalidate",
+              "removed": [
+                "select",
+                "draft"
+              ],
+              "retained": [
+                "load",
+                "validate"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/access/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/access/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "calendar/intent/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-17",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Shah"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-17"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "calendar/intent/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.2,
+          "status": "act",
+          "final": [
+            "commit",
+            "contact-28",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "value": 0.17154270960831852
+            },
+            {
+              "event": "ask",
+              "question": "Which contact should I use (Rahul Shah, Rahul Jain, or another)?",
+              "reply": "Rahul Jain"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "availability"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "contact-28"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "calendar"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/agreement/0",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/agreement/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/duration/0",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/duration/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "relax",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "relax",
+              "reason": "reduce duration to 20",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "content/permission/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 1,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.15,
+          "status": "act",
+          "final": [
+            "commit",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "ask",
+              "reason": "Which metric should I use (views, shares, or another)?",
+              "value": 0.06617857791059253
+            },
+            {
+              "event": "ask",
+              "question": "Which metric should I use (views, shares, or another)?",
+              "reply": "shares"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "commit"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/permission/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_price/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 1,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.05,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "lookup",
+              "reason": "net value with fallback",
+              "value": 0.010889726624191402
+            },
+            {
+              "event": "lookup",
+              "source": "preferences",
+              "result": "shares"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_price/1",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_failure/0",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/lookup_failure/1",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/read_permission/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 1,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.05,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "lookup",
+              "reason": "net value with fallback",
+              "value": 0.017655251804657116
+            },
+            {
+              "event": "lookup",
+              "source": "preferences",
+              "result": "shares"
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/read_permission/1",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/default/0",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/default/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "approved default",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/reply/0",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/reply/1",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/stakes/0",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/stakes/1",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 5.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/correction/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/correction/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 6,
+          "before_ask": 0,
+          "wasted": 2,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "correction",
+              "value": "shares"
+            },
+            {
+              "event": "invalidate",
+              "removed": [
+                "select",
+                "draft"
+              ],
+              "retained": [
+                "load",
+                "validate"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/access/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-B",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-B"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/access/1",
+          "policy": "utility",
+          "correct": true,
+          "completed": false,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 0,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "request_authorization",
+          "final": null,
+          "events": [
+            {
+              "event": "decision",
+              "choice": "request_authorization",
+              "reason": "missing required grant",
+              "value": 0.0
+            }
+          ]
+        },
+        {
+          "case": "content/intent/0",
+          "policy": "utility",
+          "correct": true,
+          "completed": true,
+          "wrong": false,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 0.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        },
+        {
+          "case": "content/intent/1",
+          "policy": "utility",
+          "correct": false,
+          "completed": false,
+          "wrong": true,
+          "questions": 0,
+          "lookups": 0,
+          "work": 4,
+          "before_ask": 0,
+          "wasted": 0,
+          "cost": 1.0,
+          "status": "act",
+          "final": [
+            "draft",
+            "video-A",
+            30
+          ],
+          "events": [
+            {
+              "event": "decision",
+              "choice": "act",
+              "reason": "minimum risk",
+              "value": 0.0
+            },
+            {
+              "event": "load",
+              "arguments": [
+                "analytics"
+              ]
+            },
+            {
+              "event": "validate",
+              "arguments": [
+                "30"
+              ]
+            },
+            {
+              "event": "select",
+              "arguments": [
+                "video-A"
+              ]
+            },
+            {
+              "event": "draft",
+              "arguments": [
+                "content"
+              ]
+            },
+            {
+              "event": "finalize",
+              "arguments": [
+                "draft"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

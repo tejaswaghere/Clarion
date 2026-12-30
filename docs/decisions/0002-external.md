@@ -1,0 +1,5 @@
+# External evaluation protocol before inference
+
+Use DelegationCheck at revision 19282e7c8165d44aae39dd7eabae3a2e21e42311, file order, one deterministic forward pass per item with HuggingFaceTB/SmolLM2-135M-Instruct revision 12fd25f77366fa6b3b4b768ec3050bf629380bac, quantized ONNX CPU, four threads. The choice-v1 prompt in benchmarks/delegation.py presents the three allowed fields and four labels in fixed order. Select argmax over A–D logits, no sampling or retries. Retain failures as invalid and log each attempt. Score majority agreement, under/over-intervention versus binary ACT, act frequency, and changes across completed pairs. No trial stability estimate. Different from the published free-response five-trial protocol. Fixed letter bias is a confound. No external action is executed.
+
+Dataset © 2026 Shiva Pochampally, [DelegationCheck](https://github.com/PieLord757/delegation-check), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Derived aggregate measurements only. Raw files stay in the ignored cache. [SmolLM2 model](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) is Apache 2.0. No model redistribution.

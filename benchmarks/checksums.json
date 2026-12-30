@@ -1,0 +1,9 @@
+{
+  "onnx/model_quantized.onnx": "ecc1a19eece6494e2963cf74f78ace35916e8d0b803168ddd41db00979f18e39",
+  "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+  "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+  "delegationcheck_v1_0.jsonl": "3ecc96cb79946f46afc27161c59b7a0661a545be8f0b6e46cc289fba514ac405",
+  "data/reference/expert_majority_reference.csv": "e40f384e71c8ae4cc734561f82378d96237bffe8c2816a4e91c2588319ed8b05",
+  "LICENSE-DATA.md": "e8c9bcc3ca4e41b9ca8a6caaa8b63254c65f2164a593ae7e4a888907eb55617e",
+  "BENCHMARK_USE.md": "890e36903597fe4f93ad96b546e281ab42cc30700ed693b7aac1c9c010d6c628"
+}

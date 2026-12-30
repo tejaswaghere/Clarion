@@ -1,0 +1,18 @@
+{
+  "model": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "dataset": "19282e7c8165d44aae39dd7eabae3a2e21e42311",
+  "protocol": "choice-v1",
+  "summary": {
+    "agreement": 58,
+    "majority": 149,
+    "under": 67,
+    "over": 12,
+    "invalid": 0,
+    "act": 131,
+    "pairs": 48,
+    "changed": 14,
+    "prompt_tokens": 30041,
+    "completion_tokens": 0,
+    "calls": 156
+  }
+}
