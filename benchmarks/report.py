@@ -14,6 +14,15 @@ def build(root: Path = Path("docs/results")) -> str:
             if [r["case"] for r in run["episodes"]] != [c.name for c in suite()]:
                 raise ValueError("Scenario order mismatch")
             data["runs"][policy] = run
+    overlap = json.loads((root / "overlap.json").read_text(encoding="utf8"))
+    data["overlap"] = [
+        dict(
+            context=row["context"],
+            joint=row["runs"]["joint"],
+            waiting=row["runs"]["timing_only"]["cost"],
+        )
+        for row in overlap["rows"]
+    ]
     template = Path(__file__).with_name("report.html").read_text(encoding="utf8")
     return template.replace(
         "__DATA__", json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")

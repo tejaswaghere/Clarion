@@ -20,7 +20,7 @@ After setup, the core benchmarks work offline. No activation script is needed.
 .\.venv\Scripts\python.exe -m benchmarks.video --output artifacts/replay
 ```
 
-Open `artifacts/replay/video.md`. Omit `--output` to regenerate the recorded [table](../results/video.md) and [JSON](../results/video.json). To vary costs, copy [settings](../../benchmarks/settings.json) and pass `--config path/to/settings.json`. On Linux or macOS use `.venv/bin/python` and `.venv/bin/ruff`. The library targets Python 3.11+, tested locally on 3.12.
+Open `artifacts/replay/video.md`. Omit `--output` to regenerate the recorded [table](../results/video.md) and [JSON](../results/video.json). To vary costs, copy [settings](../../benchmarks/settings.json) and pass `--config path/to/settings.json`. On Linux or macOS use `.venv/bin/python` and `.venv/bin/ruff`. The library targets Python 3.11+, tested locally on 3.12 and on hosted Linux with 3.11 and 3.12.
 
 ## Document experiments
 
@@ -29,6 +29,15 @@ Run these in the environment created above. Both commands intentionally regenera
 ```powershell
 .\.venv\Scripts\python.exe -m benchmarks.documents
 .\.venv\Scripts\python.exe -m benchmarks.reporting
+```
+
+## Joint timing and drafting
+
+Run these commands from the repository root to regenerate the timing grid and offline explorer. The report reads the stored workflow, model and overlap results. Model weights are unnecessary.
+
+```powershell
+.\.venv\Scripts\python.exe -m benchmarks.overlap
+.\.venv\Scripts\python.exe -m benchmarks.report
 ```
 
 ## Stateful commands

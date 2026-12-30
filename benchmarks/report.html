@@ -25,6 +25,11 @@ td button{border:0;padding:3px 6px;background:transparent}tr.active{background:#
 i{display:inline-block;width:80px;height:7px;background:#e2eee7;margin-right:10px}
 i span{display:block;background:#16836b;height:100%}summary{cursor:pointer;font-weight:600}
 @media(max-width:720px){#detail{grid-template-columns:1fr}main,header div,section{padding:14px}label{width:100%}}
+#settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr))}
+#comparison{background:#f3f7f5;margin:20px 0;padding:20px;border-radius:8px}
+#bars div{display:grid;grid-template-columns:110px 1fr 60px;gap:10px;align-items:center;margin:8px 0;font-variant-numeric:tabular-nums}
+#bars i{width:100%;height:14px}#bars div:first-child span{background:#7e9296}
+#tradeoff{margin-bottom:0}
 </style>
 <header><div><b>◈ &nbsp;Clarion</b><small>Offline research report</small></div></header>
 <main>
@@ -44,7 +49,15 @@ i span{display:block;background:#16836b;height:100%}summary{cursor:pointer;font-
 <label>Reply delay <output id="dv"></output><br><input type="range" min="1" max="10" value="6" id="d"></label>
 <label>Chance work resolves it <output id="pv"></output><br><input type="range" min="0" max="100" value="50" id="p"></label>
 <label>Interruption cost <output id="cv"></output><br><input type="range" min="0" max="10" value="4" id="c"></label></div>
-<p id="timing" aria-live="polite"></p></section></main>
+<p id="timing" aria-live="polite"></p></section>
+<section id="repair">
+<h2>Can a temporary draft save time?</h2>
+<p>Compare 576 recorded settings. A reply may arrive during drafting. If the audience changes, the agent must finish and discard its first draft before rebuilding it.</p>
+<div class="row" id="settings"></div>
+<div id="comparison" aria-live="polite"><h2 id="strategy"></h2>
+<div id="bars"></div><p id="tradeoff"></p></div>
+<details><summary>Assumptions</summary><p>Each setting uses common, authorized data. Work may identify the audience without a reply. An early question still incurs its interruption cost. Prices are expressed in time units. All temporary drafts stay local, and every final draft is checked.</p></details>
+</section></main>
 <script type="application/json" id="data">__DATA__</script>
 <script>
 const el=id=>document.getElementById(id), data=JSON.parse(el("data").textContent), runs=data.runs;
@@ -85,6 +98,41 @@ function timing(){
  const a=Math.max(s,d)+c,b=s+(1-p/100)*(d+c);
  el("timing").textContent=(Math.abs(a-b)<1e-9?"Equal cost":a<b?"Ask now":"Wait for shared work")+" · Expected cost now "+a.toFixed(2)+" · Deferred "+b.toFixed(2);
 }
+const settings={
+ shared:["Shared time",4],delay:["Reply delay",6],draft:["Draft time",5],
+ resolves:["Resolution chance",.25],correction:["Correction chance",.25],
+ interruption:["Question cost",1],waste_price:["Waste cost per unit",0],
+ allow_provisional:["Temporary draft",true]
+};
+for(const [key,[label,initial]] of Object.entries(settings)){
+ const control=document.createElement("select"), field=document.createElement("label");
+ field.textContent=label;
+ control.id=key;
+ for(const v of new Set(data.overlap.map(r=>r.context[key]))){
+  const title=typeof v==="boolean"?(v?"Allowed":"Forbidden"):
+      ["resolves","correction"].includes(key)?(v*100)+"%":String(v);
+  control.add(new Option(title,JSON.stringify(v)));
+ }
+ control.value=JSON.stringify(initial);
+ control.onchange=compare;
+ field.append(control);el("settings").append(field);
+}
+function compare(){
+ const selected=Object.keys(settings).map(k=>[k,JSON.parse(el(k).value)]);
+ const {joint,waiting}=data.overlap.find(r=>selected.every(([k,v])=>r.context[k]===v));
+ const plan=joint.schedule;
+ el("strategy").textContent=(plan.ask==="early"?"Ask now":"Wait for shared work")+
+   (plan.provisional?", draft while waiting":", draft after confirmation");
+ el("bars").replaceChildren();
+ for(const [label,value] of [["Timing only",waiting],["Joint policy",joint.cost]]){
+  const row=document.createElement("div"),bar=document.createElement("i"),fill=document.createElement("span");
+  fill.style.width=(value/waiting*100)+"%";bar.append(fill);
+  row.append(label,bar,value.toFixed(3));el("bars").append(row);
+ }
+ el("tradeoff").textContent="Expected cost saved "+(waiting-joint.cost).toFixed(3)+
+   " / Questions per task "+joint.questions.toFixed(3)+" / Replacement rate "+(100*joint.replacements).toFixed(1)+"%";
+}
+compare();
 list.onchange=selector.onchange=show;el("pair").onclick=()=>{list.selectedIndex^=1;show()};
 document.querySelectorAll("input").forEach(e=>e.oninput=timing);show();timing();
 </script></html>

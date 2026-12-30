@@ -33,3 +33,11 @@ Calibration asks whether predicted frequencies match observed frequencies. Futur
 ## Finite observation budgets
 
 Let V(p,S,k) be the minimum expected remaining cost for belief p, permitted sources S and remaining observation budget k. At zero budget it is the Bayes risk B(p) over permitted terminal actions. Otherwise compare B(p) with each source's price plus the sum over possible observations of their probabilities times V(posterior, S without that source, k-1). The lowest value wins. Ties favor stopping. This assumes a fixed latent intent and conditionally independent single-use sources. The [document evaluation](../results/documents.md) deliberately varies the assumed model separately from the actual one.
+
+## Overlapping clarification and drafting
+
+Use s for shared duration, d for reply delay, b for draft duration, p for the chance of independent resolution, r for the probability a tentative draft is wrong, c for the interruption price, and k for the price of discarded work per time unit. The [overlap experiment](../results/overlap.md) measures prices in equivalent time units.
+
+For an early question, the residual wait w is max(0,d-s) and expected questions q is 1. For a deferred question, w is d and q is 1-p. Without provisional drafting the expected cost is s + b + qc + (1-p)w.
+
+If permitted and w is positive, a provisional draft reduces expected cost by (1-p) times [min(w,b) - rb(1+k)]. The overlap saves min(w,b) on processing the first draft. A correction adds one full replacement after the first render and the answer are both complete. The extra kb charge prices discarded computation separately from elapsed time. Compare all allowed schedules, including the option of waiting. Exact ties prefer confirmed drafting, then deferral.

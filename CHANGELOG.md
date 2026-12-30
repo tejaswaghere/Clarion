@@ -1,5 +1,7 @@
 # Unreleased
 
+Added a permission-aware scheduling rule for temporary drafts, an independent event simulation and interactive comparisons across 576 settings.
+
 Licensed the original code under Apache 2.0 and included license metadata in Python distributions.
 
 Added stateful synthetic sales reports with audience constraints, snapshot invalidation and permission revocation. Extended CI to Linux and Windows.

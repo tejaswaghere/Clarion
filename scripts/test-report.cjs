@@ -29,5 +29,13 @@ for (const [value,label] of [[0,"Ask now"],[40,"Equal cost"],[100,"Wait for shar
   el("p").oninput();
   assert.ok(el("timing").textContent.startsWith(label));
 }
-console.log("432 episode views, case switch, policy selection and timing controls passed");
+assert.equal(data.overlap.length,576);
+for(const {context,joint} of data.overlap){
+  for(const [k,v] of Object.entries(context))el(k).value=JSON.stringify(v);
+  el("correction").onchange();
+  assert.ok(el("bars").lastChild.textContent.endsWith(joint.cost.toFixed(3)));
+  assert.equal(el("strategy").textContent.includes("draft while waiting"),joint.schedule.provisional);
+  if(!context.allow_provisional)assert.equal(joint.provisional,0);
+}
+console.log("432 episode views and 576 scheduling settings passed");
 dom.window.close();
