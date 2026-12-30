@@ -4,7 +4,9 @@ Development on [main](https://github.com/tejaswaghere/Clarion) with GitHub Actio
 
 The disagreement rule handled 48/48 simulated outcomes. Progressive handled 46/48, saved four work steps versus restart and wasted four more than waiting for answers before preparing. The optional model supplied unreliable priors. Its constrained generation got only one of eight exact sets. No evidence supports production use.
 
-Windows, Python 3.12.10, uv 0.12.23, i7-10700F, 16 GiB RAM, GTX 1050 Ti unused. Dependencies and model cache on D. Local pytest with loopback access passed 74 tests, Ruff passed, wheel built. Report logic tested with jsdom across 432 episodes. The interactive browser host was unavailable for visual verification. See the Actions tab for hosted CI status.
+Windows, Python 3.12.10, uv 0.12.23, i7-10700F, 16 GiB RAM, GTX 1050 Ti unused. Dependencies and model cache on D. Local pytest with loopback access passed 87 tests, Ruff passed, wheel built. Report logic tested with jsdom across 432 episodes. The interactive browser host was unavailable for visual verification. See the Actions tab for hosted CI status.
+
+The [document grid](docs/results/documents.md) covers noisy evidence, unlisted recipients and blank replies. The installed planner and CLI support up to three single-use observations. These scenarios are evaluated separately from the calendar and content simulation.
 
 ## Resume
 

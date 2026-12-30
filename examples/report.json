@@ -1,0 +1,103 @@
+{
+  "prior": [
+    0.75,
+    0.25,
+    0.0
+  ],
+  "actions": [
+    {
+      "name": "regional",
+      "losses": [
+        0,
+        4.0,
+        4.0
+      ],
+      "permission": "draft"
+    },
+    {
+      "name": "finance",
+      "losses": [
+        4.0,
+        0,
+        4.0
+      ],
+      "permission": "draft"
+    },
+    {
+      "name": "hold",
+      "losses": [
+        0.6,
+        0.6,
+        0
+      ],
+      "permission": "hold"
+    }
+  ],
+  "sources": [
+    {
+      "name": "lookup",
+      "outcomes": [
+        "regional",
+        "finance",
+        "miss"
+      ],
+      "channel": [
+        [
+          0.6400000000000001,
+          0.15999999999999998,
+          0.2
+        ],
+        [
+          0.15999999999999998,
+          0.6400000000000001,
+          0.2
+        ],
+        [
+          0.4,
+          0.4,
+          0.2
+        ]
+      ],
+      "cost": 0.04,
+      "permission": "directory"
+    },
+    {
+      "name": "ask",
+      "outcomes": [
+        "regional",
+        "finance",
+        "other",
+        "blank"
+      ],
+      "channel": [
+        [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ]
+      ],
+      "cost": 0.1,
+      "permission": "ask"
+    }
+  ],
+  "grants": [
+    "ask",
+    "directory",
+    "draft",
+    "hold"
+  ],
+  "budget": 2
+}

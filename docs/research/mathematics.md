@@ -29,3 +29,7 @@ For two equally likely outcomes, unit error and 75% truthful symmetric replies, 
 Regret relative to a specified oracle is U(oracle) − U(policy). A free true-intent oracle has zero cost here, so this regret equals expected cost. A fair observable-state oracle instead pays for questions. It is optimal only under the stipulated channel, loss and horizon.
 
 Calibration asks whether predicted frequencies match observed frequencies. Future checks include multiclass Brier score Σ(pᵢ − yᵢ)² per one-hot target, negative log probability of the true intent and bin-weighted absolute accuracy/confidence gaps (ECE). A missing truth gives infinite log loss. Report coverage separately before any smoothing. Use held-out groups and reliability plots. Current priors are synthetic. One-step value ignores future options, dependence between questions, changing intent and the cost of stale state.
+
+## Finite observation budgets
+
+Let V(p,S,k) be the minimum expected remaining cost for belief p, permitted sources S and remaining observation budget k. At zero budget it is the Bayes risk B(p) over permitted terminal actions. Otherwise compare B(p) with each source's price plus the sum over possible observations of their probabilities times V(posterior, S without that source, k-1). The lowest value wins. Ties favor stopping. This assumes a fixed latent intent and conditionally independent single-use sources. The [document evaluation](../results/documents.md) deliberately varies the assumed model separately from the actual one.

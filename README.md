@@ -12,6 +12,17 @@ Clarion is a working name for a local decision-theory experiment. Suppose “bes
 
 **Implemented** — a dependency-free Python library for finite decisions, seven experimental policies and a reproducible simulator. [The uniform run](docs/results/video.md) selected correctly in all 81 cases with 72 questions by comparing all winners. A cost-aware rule tied it. [See when the policies diverge](docs/results/analysis.md).
 
+## Plan under unreliable evidence
+
+[Document experiment](docs/results/documents.md) ? [Observation model](examples/report.json)
+
+Should a blank reply trigger a directory lookup? The planner builds a tree of permitted choices, weighs the cost of each observation and updates its belief after each outcome. On a synthetic 108-setting grid, assuming 99% directory accuracy raised the wrong-draft rate from 6.79% to 12.81%. The example below uses the local environment described under Run in VS Code.
+
+```powershell
+.\.venv\Scripts\clarion.exe plan examples/report.json
+.\.venv\Scripts\clarion.exe plan examples/report.json --observe ask=blank --observe lookup=finance
+```
+
 ## Stateful decision explorer
 
 Open the [offline report](docs/results/explorer.html) in a browser after cloning, or use the local preview below. Switch paired scenarios to see which evidence, permissions or corrections change the result. Select a policy to inspect its steps. Adjust the timing controls to compare asking early with waiting for useful work.

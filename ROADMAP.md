@@ -13,4 +13,4 @@
 | 8 · Demonstration | Local API and offline explorer tested | Local API and interactive plan, timing and cost comparisons validated against recorded runs |
 | 9 · Release readiness | Deferred | Confirm name, licenses, clean installation, documentation and release approval before publication |
 
-Longer term, add document reporting and grow toward 200 validated cases if diversity warrants it. Investigate reinforcement learning only after simpler baselines provide a measurable target.
+The first document decision grid is operational. Add stateful document access and grow toward 200 validated cases if diversity warrants it. Investigate reinforcement learning only after simpler baselines provide a measurable target.

@@ -6,6 +6,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from .planning import reusable
+from .sequential import Action, Policy, Source, solve
 from .workflow import POLICIES, Request, choose
 
 
@@ -29,12 +30,39 @@ def evaluate(request: Request, policy: str) -> dict:
     return dict(schema=1, choice=asdict(decision), shared=[asdict(s) for s in shared])
 
 
+def contingent(raw: dict, observations: list[str]) -> Policy:
+    """Read a finite observation model. Outcomes can only select existing branches."""
+    if not isinstance(raw["grants"], list):
+        raise ValueError("Expected a grant list")
+    actions = tuple(Action(a["name"], tuple(a["losses"]), a["permission"]) for a in raw["actions"])
+    sources = tuple(
+        Source(
+            s["name"],
+            tuple(s["outcomes"]),
+            tuple(map(tuple, s["channel"])),
+            s["cost"],
+            s["permission"],
+        )
+        for s in raw["sources"]
+    )
+    policy = solve(tuple(raw["prior"]), actions, sources, frozenset(raw["grants"]), raw["budget"])
+    for item in observations:
+        source, separator, outcome = item.partition("=")
+        if not separator or policy.name != source:
+            raise ValueError("Observation does not match the next source")
+        policy = policy.observe(outcome)
+    return policy
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="clarion")
     commands = parser.add_subparsers(required=True, dest="command")
     analyze = commands.add_parser("analyze")
     analyze.add_argument("input", type=Path)
     analyze.add_argument("--policy", choices=POLICIES, default="progressive")
+    plan = commands.add_parser("plan", help="Plan with noisy observations and a finite budget")
+    plan.add_argument("input", type=Path)
+    plan.add_argument("--observe", action="append", default=[], metavar="SOURCE=OUTCOME")
     replay = commands.add_parser("replay")
     replay.add_argument("input", type=Path)
     replay.add_argument("case")
@@ -44,6 +72,8 @@ def main() -> None:
         raw = json.loads(args.input.read_text(encoding="utf8"))
         if args.command == "analyze":
             out = evaluate(parse(raw), args.policy)
+        elif args.command == "plan":
+            out = dict(schema=1, policy=asdict(contingent(raw, args.observe)))
         else:
             if raw["schema"] != 1:
                 raise ValueError("Unsupported trace version")
