@@ -22,3 +22,11 @@ Both sets are hand-authored regression material. The revised scores include tuni
 ## Limits
 
 The grammar is narrow. It can miss negation, unfamiliar names, operations and unsupported constraints. A draft is a short description. Dates, time zones, reporting periods and clip boundaries are not resolved. The catalog contains one fixed analytics snapshot. Shared steps are suggestions. No calendar, file, mail or video service is connected. Replies select from the supported workspace and cannot grant access. Model scores are label probabilities or cosine similarities. Candidate weights are synthetic and uniform.
+
+## Independent wording
+
+Use `python -m benchmarks.phrasing` before looking at the regression prompts. The ten situations specify goals. Supply one natural English instruction for each. Use fictional details only. The collector withholds predictions until all ten are present. It writes the list to `artifacts/phrasing.json` and reuses that file on subsequent runs. To start a separate batch, use a fresh path such as `--batch artifacts/second.json`. No prompts are uploaded.
+
+The terminal report omits request text. The `correct` count covers ten initial decisions. The `answered` count covers three scripted follow-ups. A wrong draft includes an incorrect domain even if the chosen name matches. Compare on identical input with `--router hybrid` after the optional setup in the [reproduction guide](../guides/reproduce.md). Check any failures against the original goal before changing the parser. A writer can accidentally change the task.
+
+A new writer supplies independent wording only. The ten underlying situations, expected targets and scripted replies are developer-defined. Reusing the same writer or editing prompts after seeing scores limits what the results can establish. Keep first attempts separate from later debugging. This small exercise cannot estimate production accuracy.

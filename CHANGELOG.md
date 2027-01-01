@@ -1,5 +1,7 @@
 # Unreleased
 
+Added a local wording exercise that withholds predictions until all ten requests are collected.
+
 Added an exact selective feedback simulation and interactive review cost comparison.
 
 Added English draft proposals to the SDK, CLI and local explorer. Compared rules with two optional local models and archived the first run.

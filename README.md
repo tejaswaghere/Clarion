@@ -45,6 +45,10 @@ print(engine.evaluate(request, reply="shares").draft)  # 20-second clip from vid
 
 The local preview also accepts JSON at `POST /v1/ask` with a required `request` (up to 512 characters) and optional `reply` (up to 128). Repeat the original request when answering. A reply requires a pending question. The server stores no session. The default rules handle a small English vocabulary for meetings, sales reports and video selection. The `act` result describes a simulated draft. See [model comparisons and limitations](docs/results/language.md).
 
+### Test your own wording
+
+Run `uv run --no-sync python -m benchmarks.phrasing` in a terminal. Write ten short requests using the fictional situations shown. The program collects the full batch before revealing predictions. It saves the raw requests in the ignored local file `artifacts/phrasing.json`. Running it again replays the same batch. See [how to interpret the scores](docs/results/language.md#independent-wording).
+
 ## A decision with an incomplete answer
 
 The [report example](examples/report.json) asks which team should receive a draft. If the user has no answer, the planner considers a directory lookup. The directory can be wrong.
