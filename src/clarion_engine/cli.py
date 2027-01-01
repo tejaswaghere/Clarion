@@ -57,6 +57,11 @@ def contingent(raw: dict, observations: list[str]) -> Policy:
 def main() -> None:
     parser = argparse.ArgumentParser(prog="clarion")
     commands = parser.add_subparsers(required=True, dest="command")
+    ask = commands.add_parser("ask", help="Assess a short English draft request")
+    ask.add_argument("request")
+    ask.add_argument("--reply")
+    ask.add_argument("--router", choices=("rules", "minilm", "hybrid", "smollm"), default="rules")
+    ask.add_argument("--cache", type=Path, default=Path(".cache/research"))
     analyze = commands.add_parser("analyze")
     analyze.add_argument("input", type=Path)
     analyze.add_argument("--policy", choices=POLICIES, default="progressive")
@@ -69,6 +74,14 @@ def main() -> None:
     replay.add_argument("--policy", default="progressive")
     args = parser.parse_args()
     try:
+        if args.command == "ask":
+            from .engine import ClarificationEngine
+            from .routing import local_router
+
+            engine = ClarificationEngine(router=local_router(args.router, args.cache))
+            assessment = engine.evaluate(args.request, reply=args.reply)
+            print(json.dumps(dict(schema=1, **asdict(assessment)), indent=2, allow_nan=False))
+            return
         raw = json.loads(args.input.read_text(encoding="utf8"))
         if args.command == "analyze":
             out = evaluate(parse(raw), args.policy)
@@ -82,7 +95,7 @@ def main() -> None:
             if out is None:
                 raise ValueError("Unknown scenario")
         print(json.dumps(out, indent=2, allow_nan=False))
-    except (AttributeError, KeyError, ValueError, TypeError, OSError) as e:
+    except (ImportError, AttributeError, KeyError, ValueError, TypeError, OSError) as e:
         parser.error(str(e))
 
 

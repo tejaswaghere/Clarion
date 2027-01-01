@@ -39,3 +39,32 @@ for(const {context,joint} of data.overlap){
 }
 console.log("432 episode views and 576 scheduling settings passed");
 dom.window.close();
+
+async function checkForm(){
+  const page=new JSDOM(html,{url:"http://127.0.0.1:8765/",runScripts:"dangerously"});
+  const get=id=>page.window.document.getElementById(id);
+  const calls=[];
+  page.window.fetch=async (url,options)=>{
+    assert.equal(url,"/v1/ask");
+    const body=JSON.parse(options.body);
+    calls.push(body);
+    return {ok:true,json:async()=>({action:body.reply?"act":"ask",
+      question:body.reply?null:"Which contact?",draft:"Report for <Jain>",
+      assumptions:[],shared_steps:["prepare template"]})};
+  };
+  const submit=()=>get("ask").onsubmit({preventDefault(){}});
+  assert.equal(get("ask").hidden,false);
+  await submit();
+  assert.equal(get("replyBox").hidden,false);
+  get("replyText").value="Jain";
+  await submit();
+  assert.equal(calls[1].reply,"Jain");
+  assert.match(get("answer").textContent,/<Jain>/);
+  assert.equal(get("answer").children.length,0);
+  await submit();
+  get("promptText").oninput();
+  assert.equal(get("replyBox").hidden,true);
+  page.window.close();
+  console.log("Local clarification form passed");
+}
+checkForm().catch(error=>{console.error(error);process.exitCode=1});

@@ -22,11 +22,28 @@ Install Python 3.12 and uv, then run these commands from the directory where you
 git clone https://github.com/tejaswaghere/Clarion.git
 cd Clarion
 uv sync --locked --python 3.12
+uv run --no-sync clarion ask "Prepare a sales report for Rahul"
+uv run --no-sync clarion ask "Prepare a sales report for Rahul" --reply Jain
 uv run --no-sync clarion analyze examples/meeting.json
 uv run --no-sync python -m benchmarks.preview
 ```
 
 Open [the local explorer](http://127.0.0.1:8765/) and switch between paired scenarios. Select a policy to see the steps it retained after a correction. Stop the preview with Ctrl+C. You can also open [explorer.html](docs/results/explorer.html) directly in a browser from your clone.
+
+## Try a request
+
+Use the local explorer form or call the Python API. Opening the HTML directly supports recorded examples only.
+
+```python
+from clarion_engine import ClarificationEngine
+
+engine = ClarificationEngine()
+request = "Prepare a clip from my best video"
+print(engine.evaluate(request).question)
+print(engine.evaluate(request, reply="shares").draft)  # 20-second clip from video-B
+```
+
+The local preview also accepts JSON at `POST /v1/ask` with a required `request` (up to 512 characters) and optional `reply` (up to 128). Repeat the original request when answering. A reply requires a pending question. The server stores no session. The default rules handle a small English vocabulary for meetings, sales reports and video selection. The `act` result describes a simulated draft. See [model comparisons and limitations](docs/results/language.md).
 
 ## A decision with an incomplete answer
 

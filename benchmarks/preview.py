@@ -2,9 +2,11 @@
 
 import argparse
 import json
+from dataclasses import asdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+from clarion_engine import ClarificationEngine
 from clarion_engine.cli import evaluate, parse
 
 REPORT = Path(__file__).resolve().parents[1] / "docs/results/explorer.html"
@@ -38,7 +40,7 @@ class Handler(BaseHTTPRequestHandler):
             self.respond(404, b'{"error":"unknown route"}')
 
     def do_POST(self) -> None:
-        if not self.local() or self.path != "/v1/analyze":
+        if not self.local() or self.path not in ("/v1/analyze", "/v1/ask"):
             self.respond(404, b'{"error":"unknown route"}')
             return
         try:
@@ -50,10 +52,15 @@ class Handler(BaseHTTPRequestHandler):
             ):
                 raise ValueError
             body = json.loads(self.rfile.read(size))
-            request = parse(body["request"])
-            if len(request.options) > 16:
-                raise ValueError
-            result = evaluate(request, body.get("policy", "progressive"))
+            if self.path == "/v1/ask":
+                if not isinstance(body, dict) or body.keys() - {"request", "reply"}:
+                    raise ValueError
+                result = dict(schema=1, **asdict(ClarificationEngine().evaluate(**body)))
+            else:
+                request = parse(body["request"])
+                if len(request.options) > 16:
+                    raise ValueError
+                result = evaluate(request, body.get("policy", "progressive"))
             payload = json.dumps(result, allow_nan=False).encode()
         except (AttributeError, ValueError, KeyError, TypeError, OverflowError, RecursionError):
             self.respond(400, b'{"error":"invalid request or unsupported policy"}')

@@ -78,3 +78,17 @@ uv sync --locked --group local --python 3.12 --no-python-downloads
 ```
 
 The external runner requires a fresh log path to preserve previous attempts. For intentional regeneration of the tracked local studies run `python -m benchmarks.calibration`, `python -m benchmarks.generation` and `python -m benchmarks.generation --constrained` with the project interpreter. Check the model notes for provenance and limits. Model text is untrusted research data. Never execute it.
+
+## English routing
+
+The default rules require no model. To reproduce [the revised comparison](../results/language.md), use the repository root and opt into both pinned model downloads. Cached artifacts are checked against the committed hashes.
+
+```sh
+uv sync --locked --group local --python 3.12
+uv run --no-sync python -m benchmarks.fetch minilm
+uv run --no-sync python -m benchmarks.fetch model
+uv run --no-sync clarion ask "Prepare a meeting with Rahul" --router hybrid
+uv run --no-sync python -m benchmarks.language --output artifacts/language.json
+```
+
+The MiniLM export targets AVX2 CPUs. The model files stay under `.cache/research`. Floating point similarities can vary by host. Tests replay recorded route decisions and independently recompute the rules baseline without model dependencies.

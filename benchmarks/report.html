@@ -30,11 +30,26 @@ i span{display:block;background:#16836b;height:100%}summary{cursor:pointer;font-
 #bars div{display:grid;grid-template-columns:110px 1fr 60px;gap:10px;align-items:center;margin:8px 0;font-variant-numeric:tabular-nums}
 #bars i{width:100%;height:14px}#bars div:first-child span{background:#7e9296}
 #tradeoff{margin-bottom:0}
+#ask input{display:block;width:100%;margin-top:5px;border:1px solid #98b4ab;border-radius:7px;padding:11px;font:16px system-ui}
+#ask button{background:#12675a;color:white;padding:11px 22px}
+#ask button:hover{background:#123a39}
+#answer{white-space:pre-line;display:block;margin-top:14px;color:#125447}
 </style>
 <header><div><b>◈ &nbsp;Clarion</b><small>Offline research report</small></div></header>
 <main>
 <h1>Decision explorer</h1>
 <p>Follow one request through different policies. All actions are simulated.</p>
+<section>
+<h2>Try a request</h2>
+<p id="launch">Run <code>python -m benchmarks.preview</code> and open <code>http://127.0.0.1:8765/</code> to try your own requests locally.</p>
+<form id="ask" hidden>
+<p>Use the sample contacts or ask for a clip from your best video. Clarion can propose a draft. Nothing is sent or saved.</p>
+<div class="row">
+<label>Request<input id="promptText" maxlength="512" required value="Prepare a sales report for Rahul"></label>
+<label id="replyBox" hidden>Reply<input id="replyText" maxlength="128"></label>
+<button id="assess">Assess</button></div>
+<output id="answer" aria-live="polite"></output>
+</form></section>
 <section>
 <div class="row"><label>Scenario<select id="scenario"></select></label><label>Policy<select id="policy"></select></label>
 <button id="pair">Switch paired case ⇄</button></div>
@@ -60,6 +75,40 @@ i span{display:block;background:#16836b;height:100%}summary{cursor:pointer;font-
 </section></main>
 <script type="application/json" id="data">__DATA__</script>
 <script>
+if(location.protocol==="http:" && ["127.0.0.1","localhost"].includes(location.hostname)){
+  const get=id=>document.getElementById(id);
+  const form=get("ask"), prompt=get("promptText"), reply=get("replyText"), answer=get("answer");
+  get("launch").hidden=true;
+  form.hidden=false;
+  function pending(active){
+    get("replyBox").hidden=!active;
+    reply.required=active;
+    reply.value="";
+    get("assess").textContent=active?"Use reply":"Assess";
+  }
+  prompt.oninput=()=>{pending(false);answer.textContent=""};
+  form.onsubmit=async event=>{
+    event.preventDefault();
+    const body={request:prompt.value};
+    if(reply.required)body.reply=reply.value;
+    prompt.disabled=reply.disabled=get("assess").disabled=true;
+    try{
+      const response=await fetch("/v1/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+      if(!response.ok)throw Error();
+      const result=await response.json();
+      pending(result.action==="ask" || (body.reply && result.action==="block"));
+      answer.textContent=[result.question || result.draft || result.action.replaceAll("_"," "),
+        result.reason,...result.assumptions,
+        result.shared_steps.length?"Shared work includes "+result.shared_steps.join(", "):""].filter(Boolean).join("\n");
+    }catch{
+      answer.textContent="Check the request and the local preview server, then try again.";
+    }finally{
+      prompt.disabled=reply.disabled=get("assess").disabled=false;
+      if(reply.required)reply.focus();
+    }
+  };
+}
+
 const el=id=>document.getElementById(id), data=JSON.parse(el("data").textContent), runs=data.runs;
 const list=el("scenario"), selector=el("policy");
 const clean=s=>s.replaceAll("_"," ");
@@ -134,5 +183,5 @@ function compare(){
 }
 compare();
 list.onchange=selector.onchange=show;el("pair").onclick=()=>{list.selectedIndex^=1;show()};
-document.querySelectorAll("input").forEach(e=>e.oninput=timing);show();timing();
+document.querySelectorAll("input[type=range]").forEach(e=>e.oninput=timing);show();timing();
 </script></html>

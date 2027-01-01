@@ -25,6 +25,18 @@ def test_local_api_and_report():
 
             assert call("GET", "/") == (200, Path("docs/results/explorer.html").read_bytes())
             assert call("GET", "/STATUS.md")[0] == 404
+            request = {"request": "Prepare a meeting with Rahul"}
+            code, payload = call("POST", "/v1/ask", json.dumps(request))
+            assert code == 200 and json.loads(payload)["action"] == "ask"
+            code, payload = call("POST", "/v1/ask", json.dumps(dict(request, reply="Jain")))
+            assert code == 200 and json.loads(payload)["target"] == "Rahul Jain"
+            for extra in (
+                {"grants": ["send"]},
+                {"request": 1},
+                {"reply": "x" * 129},
+                {"router": "hybrid"},
+            ):
+                assert call("POST", "/v1/ask", json.dumps(dict(request, **extra)))[0] == 400
             req = json.loads(Path("examples/meeting.json").read_text())
             body = json.dumps({"request": req})
             code, payload = call("POST", "/v1/analyze", body)

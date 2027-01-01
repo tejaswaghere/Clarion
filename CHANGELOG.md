@@ -1,5 +1,7 @@
 # Unreleased
 
+Added English draft proposals to the SDK, CLI and local explorer. Compared rules with two optional local models and archived the first run.
+
 Tested raw and smoothed historical correction rates against stable and shifting simulated behavior.
 
 Added a permission-aware scheduling rule for temporary drafts, an independent event simulation and interactive comparisons across 576 settings.

@@ -5,5 +5,7 @@
   "delegationcheck_v1_0.jsonl": "3ecc96cb79946f46afc27161c59b7a0661a545be8f0b6e46cc289fba514ac405",
   "data/reference/expert_majority_reference.csv": "e40f384e71c8ae4cc734561f82378d96237bffe8c2816a4e91c2588319ed8b05",
   "LICENSE-DATA.md": "e8c9bcc3ca4e41b9ca8a6caaa8b63254c65f2164a593ae7e4a888907eb55617e",
-  "BENCHMARK_USE.md": "890e36903597fe4f93ad96b546e281ab42cc30700ed693b7aac1c9c010d6c628"
+  "BENCHMARK_USE.md": "890e36903597fe4f93ad96b546e281ab42cc30700ed693b7aac1c9c010d6c628",
+  "minilm/tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "minilm/onnx/model_quint8_avx2.onnx": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21"
 }
