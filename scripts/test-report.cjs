@@ -38,6 +38,23 @@ for(const {context,joint} of data.overlap){
   if(!context.allow_provisional)assert.equal(joint.provisional,0);
 }
 console.log("432 episode views and 576 scheduling settings passed");
+for(const option of el("regime").options){
+  el("regime").value=option.value;
+  el("regime").onchange();
+  for(const price of [0,0.1,1]){
+    el("price").value=price;
+    el("price").oninput();
+    const rows=data.feedback.filter(r=>[r.past,r.current].join(",")===option.value);
+    assert.equal(el("auditRows").rows.length,4);
+    const cost=r=>r.cost+price*r.audits;
+    const best=rows.sort((a,b)=>cost(a)-cost(b))[0];
+    assert.ok(el("recommend").textContent.startsWith(best.audit*100+"%"));
+  }
+}
+el("price").value="-1";
+el("price").oninput();
+assert.equal(el("auditRows").rows.length,0);
+console.log("12 review cost comparisons passed");
 dom.window.close();
 
 async function checkForm(){

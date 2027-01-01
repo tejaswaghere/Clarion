@@ -9,8 +9,8 @@ b{font-size:20px;letter-spacing:-.8px}small,h3,label{font:600 12px/1.5 Consolas,
 h1{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-1.6px;margin:10px 0}
 p{margin:8px 0 20px;color:#496162}section{border:1px solid #d3ded7;border-radius:14px;background:white;padding:22px;margin:18px 0}
 .row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}label{flex:auto;color:#466462}
-select,button{background:white;color:#133e3c;padding:10px 12px;font:500 15px system-ui;border:1px solid #b0c5bf;border-radius:7px;cursor:pointer}
-select{display:block;margin-top:5px;width:100%}button:hover,button:focus-visible{background:#dbefe6}
+select,button,#price{background:white;color:#133e3c;padding:10px 12px;font:500 15px system-ui;border:1px solid #b0c5bf;border-radius:7px;cursor:pointer}
+select,#price{display:block;margin-top:5px;width:100%}button:hover,button:focus-visible{background:#dbefe6}
 h2{font-size:21px;letter-spacing:-.5px;margin:0 0 10px}h3{color:#506462;margin:0 0 10px}
 #detail{display:grid;grid-template-columns:1fr 1.5fr;gap:26px;margin-top:24px}
 #badge{background:#e0f3e8;color:#156342;border-radius:5px;display:inline-block;padding:5px 10px;font-weight:600}
@@ -72,7 +72,21 @@ i span{display:block;background:#16836b;height:100%}summary{cursor:pointer;font-
 <div id="comparison" aria-live="polite"><h2 id="strategy"></h2>
 <div id="bars"></div><p id="tradeoff"></p></div>
 <details><summary>Assumptions</summary><p>Each setting uses common, authorized data. Work may identify the audience without a reply. An early question still incurs its interruption cost. Prices are expressed in time units. All temporary drafts stay local, and every final draft is checked.</p></details>
-</section></main>
+</section>
+<section id="auditing">
+<h2>When is extra feedback worth the cost?</h2>
+<p>Some draft mistakes go unseen because the planner stops drafting. Compare four ways to review those skipped tasks over 64 simulated requests. Each row averages 96 settings.</p>
+<div class="row">
+<label>Correction rate before and after<select id="regime">
+<option value="0.75,0.25">75% to 25%</option><option value="0.25,0.75">25% to 75%</option>
+<option value="0.25,0.25">Steady at 25%</option><option value="0.75,0.75">Steady at 75%</option>
+</select></label>
+<label>Cost per extra review<input id="price" type="number" min="0" step="0.01" max="100" value="0.10"></label>
+</div>
+<div style="overflow:auto"><table><thead><tr><th>Review rate</th><th>Reviews per 100 tasks</th><th>Wrong rate estimate at end</th><th>Total cost per task</th></tr></thead><tbody id="auditRows"></tbody></table></div>
+<p id="recommend" aria-live="polite"></p>
+</section>
+</main>
 <script type="application/json" id="data">__DATA__</script>
 <script>
 if(location.protocol==="http:" && ["127.0.0.1","localhost"].includes(location.hostname)){
@@ -183,5 +197,26 @@ function compare(){
 }
 compare();
 list.onchange=selector.onchange=show;el("pair").onclick=()=>{list.selectedIndex^=1;show()};
+function auditComparison(){
+  const field=id=>document.getElementById(id);
+  const price=field("price").valueAsNumber;
+  field("auditRows").replaceChildren();
+  if(!Number.isFinite(price)||price<0||price>100){
+    field("recommend").textContent="Enter a review cost between 0 and 100.";
+    return;
+  }
+  const runs=data.feedback.filter(r=>[r.past,r.current].join(",")===field("regime").value);
+  let best=Infinity, rate=0;
+  for(const r of runs){
+    const total=r.cost+price*r.audits;
+    const row=field("auditRows").insertRow();
+    for(const entry of [r.audit*100+"%",(100*r.audits).toFixed(1),(100*r.final_wrong).toFixed(1)+"%",total.toFixed(4)])row.insertCell().textContent=entry;
+    if(total<best){best=total;rate=100*r.audit}
+  }
+  field("recommend").textContent=rate+"% has the lowest cost among the four review rates. Keeping the old estimate costs "+runs[0].frozen.toFixed(4)+" per task.";
+}
+document.getElementById("regime").onchange=auditComparison;
+document.getElementById("price").oninput=auditComparison;
+auditComparison();
 document.querySelectorAll("input[type=range]").forEach(e=>e.oninput=timing);show();timing();
 </script></html>

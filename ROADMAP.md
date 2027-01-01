@@ -7,7 +7,7 @@
 | 2 · Stateful simulation | 48 cases tested | 30–50 validated calendar and content scenarios, matched pairs, private simulator state, final-state checks, permission and feasibility tests |
 | 3 · Model adapters | Local scorer and constrained decoder tested | Optional local provider and deterministic double, invalid-output handling, coverage, deduplication and token accounting |
 | 4 · Progressive execution | Shared work and repair tested | Compare early and deferred asking on validated DAGs. Reject cycles, test authorized reuse and invalidate stale descendants on correction |
-| 5 · Policy optimization | Timing, repair and historical rate shifts tested | Compare lookup costs, question ranking, calibration and learned policies to rules on group-held-out scenarios |
+| 5 · Policy optimization | Timing, repair and online feedback shifts tested | Compare lookup costs, question ranking, calibration and learned policies to rules on group-held-out scenarios |
 | 6 · Evaluation | One external protocol tested | Review external licenses, reproduce compatible baselines, run paired ablations and report uncertainty and failures |
 | 7 · Developer tools | English SDK, CLI and replay tested | Stable SDK, CLI, configuration, versioned traces, replay and integration examples |
 | 8 · Demonstration | Local draft form, API and offline explorer tested | Local API and interactive plan, timing and cost comparisons validated against recorded runs |

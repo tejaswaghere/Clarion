@@ -41,3 +41,9 @@ Use s for shared duration, d for reply delay, b for draft duration, p for the ch
 For an early question, the residual wait w is max(0,d-s) and expected questions q is 1. For a deferred question, w is d and q is 1-p. Without provisional drafting the expected cost is s + b + qc + (1-p)w.
 
 If permitted and w is positive, a provisional draft reduces expected cost by (1-p) times [min(w,b) - rb(1+k)]. The overlap saves min(w,b) on processing the first draft. A correction adds one full replacement after the first render and the answer are both complete. The extra kb charge prices discarded computation separately from elapsed time. Compare all allowed schedules, including the option of waiting. Exact ties prefer confirmed drafting, then deferral.
+
+## Selectively observed corrections
+
+In the [feedback experiment](../results/feedback.md), the state s holds the current regime and an evidence counter. Let d(s) be the probability of actually drafting under the chosen schedule, a the audit probability on skipped tasks and r the hidden correction probability. The label is observed with probability q(s) = d(s) + (1 - d(s)) a. Within each setting the label and selection are conditionally independent given the state.
+
+The simulator assigns masses q(s) r, q(s) (1 - r) and 1 - q(s) to correction, match and missing. For each state and outcome, add its current state mass times the corresponding outcome mass to the successor given by the counter rule. The planner chooses its schedule before this update. Each step costs the schedule expectation plus the review fee times (1 - d(s)) a. The run averages over states and time. A negative break-even fee means that even free extra labels increased expected task cost.

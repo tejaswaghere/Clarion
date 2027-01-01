@@ -23,6 +23,7 @@ def build(root: Path = Path("docs/results")) -> str:
         )
         for row in overlap["rows"]
     ]
+    data["feedback"] = json.loads((root / "feedback.json").read_text(encoding="utf8"))["rows"]
     template = Path(__file__).with_name("report.html").read_text(encoding="utf8")
     return template.replace(
         "__DATA__", json.dumps(data, separators=(",", ":")).replace("<", "\\u003c")

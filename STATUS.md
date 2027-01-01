@@ -6,13 +6,13 @@ Development on [main](https://github.com/tejaswaghere/Clarion) with GitHub Actio
 
 The disagreement rule handled 48/48 simulated outcomes. Progressive handled 46/48, saved four work steps versus restart and wasted four more than waiting for answers before preparing. The optional model supplied unreliable priors. Its constrained generation got only one of eight exact sets. No evidence supports production use.
 
-Windows, Python 3.12.10, uv 0.12.23, i7-10700F, 16 GiB RAM, GTX 1050 Ti unused. Dependencies and model cache on D. Local pytest with loopback access passed 128 tests, Ruff passed, wheel built. Report logic tested with jsdom across 432 episodes. The interactive browser host was unavailable for visual verification. See the Actions tab for hosted CI status.
+Windows, Python 3.12.10, uv 0.12.23, i7-10700F, 16 GiB RAM, GTX 1050 Ti unused. Dependencies and model cache on D. Local pytest with loopback access passed 132 tests, Ruff passed, wheel built. Report logic tested with jsdom across 432 episodes. The interactive browser host was unavailable for visual verification. See the Actions tab for hosted CI status.
 
 The [document grid](docs/results/documents.md) covers noisy evidence, unlisted recipients and blank replies. The installed planner and CLI support up to three single-use observations. A separate [reporting experiment](docs/results/reporting.md) checks 20 audience and snapshot cases per strategy. Restricted records wait for an audience. The three protocols are evaluated separately.
 
 The [timing and correction study](docs/results/overlap.md) connects the report desk to a simulated reply clock. All 576 settings are available in the explorer. Joint optimization lowered cost only slightly compared with the separate decisions. The simpler approach had lower mean latency. Apache 2.0 license metadata and contents are verified in the wheel and source archive on CI.
 
-[History sensitivity](docs/results/history.md) tests estimated correction rates. Stale histories can make provisional work more expensive than a timing-only policy. The next research question is how to detect a shift from limited, selectively observed feedback.
+[History sensitivity](docs/results/history.md) tests estimated correction rates. Stale histories can make provisional work more expensive than a timing-only policy. The [online feedback study](docs/results/feedback.md) shows how skipped drafts can conceal a decline in correction rates. The explorer includes a review cost calculator.
 
 ## Resume
 

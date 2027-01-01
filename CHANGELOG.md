@@ -1,5 +1,7 @@
 # Unreleased
 
+Added an exact selective feedback simulation and interactive review cost comparison.
+
 Added English draft proposals to the SDK, CLI and local explorer. Compared rules with two optional local models and archived the first run.
 
 Tested raw and smoothed historical correction rates against stable and shifting simulated behavior.

@@ -77,6 +77,7 @@ The planner accepts an explicit model and grants. Observations update the belief
 | [Missing recipients](docs/results/documents.md) | Assuming 99% directory accuracy increased wrong drafts from 6.79% to 12.81% across 108 settings. |
 | [Report corrections](docs/results/reporting.md) | Selective repair used 92 operations versus 108 for restart. Asking early used 84. |
 | [Timing and repair](docs/results/overlap.md) | Choosing when to ask and whether to draft jointly reduced cost in 26 of 288 permitted settings and tied in 262. |
+| [Selective feedback](docs/results/feedback.md) | Audits helped detect a falling correction rate. At a steady high rate, extra feedback increased false switches. |
 | [Learning from corrections](docs/results/history.md) | When the correction rate rose from 25% to 75%, waiting for confirmation beat both estimates at every tested history size. |
 | [Local model](docs/results/model-notes.md) | Constrained decoding produced eight valid lists. Only one contained exactly the intended interpretations. |
 
